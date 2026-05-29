@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Me | SYED MEDIA</title>
+    <link rel="icon" href="SYED MEDIA.png" />
+    <style>
+      :root {
+        --bg-main: #F9F8F4;
+        --bg-card: #FFFFFF;
+        --text-primary: #2C3531;
+        --header-bg: #6B8E7B;
+        --header-link: #EAE6D7;
+        --accent-gold: #D4AF37;
+        --footer-bg: #2C3531;
+      }
+
+      [data-theme="dark"] {
+        --bg-main: #1A1F1C;
+        --bg-card: #242B27;
+        --text-primary: #EAE6D7;
+        --header-bg: #141816;
+        --footer-bg: #0D100F;
+        --accent-gold: #C5A059;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: 'Segoe UI', sans-serif; background-color: var(--bg-main); color: var(--text-primary); transition: 0.4s; line-height: 1.7; }
+
+      header { background-color: var(--header-bg); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+      .logo { height: 60px; width: auto; }
+      nav a { color: var(--header-link); text-decoration: none; margin-left: 20px; font-weight: 500; text-transform: uppercase; font-size: 13px; }
+      
+      main { max-width: 800px; margin: 50px auto; padding: 0 20px; }
+      section { background-color: var(--bg-card); padding: 40px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+      h1 { font-size: 2rem; color: var(--accent-gold); margin-top: 0; }
+      
+      .contact-btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background-color: var(--accent-gold);
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+      footer { background-color: var(--footer-bg); color: #ccc; padding: 30px; text-align: center; margin-top: 60px; }
+    </style>
+  </head>
+  <body>
+
+    <header>
+      <img src="edited-photo.png" alt="logo" class="logo"/>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="aboutus.html">About Me</a>
+        <button id="themeToggle" onclick="toggleTheme()" style="margin-left:20px; cursor:pointer;">🌙 Mode</button>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Syed Abd-ul-Rehman</h1>
+        <p><strong>Frontend Web Developer</strong></p>
+        <article>
+          <p>Hello! I am a passionate web developer. My journey started out of curiosity, learning through YouTube, and it has now transformed into a professional skill set in web development.</p>
+          <p>I specialize in <strong>HTML, CSS, and JavaScript</strong>. I love building responsive, "Article-type" websites that offer a clean and elegant reading experience.</p>
+          <p>My goal is to learn modern frameworks and establish my own digital agency to help clients bring their creative ideas to life.</p>
+          <a href="https://wa.me/923466162954" class="contact-btn">Hire Me / Contact</a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 SYED MEDIA. All rights reserved.</p>
+    </footer>
+
+    <script>
+      function toggleTheme() {
+        const body = document.body;
+        const isDark = body.getAttribute('data-theme') === 'dark';
+        body.setAttribute('data-theme', isDark ? '' : 'dark');
+      }
+    </script>
+  </body>
+</html>
